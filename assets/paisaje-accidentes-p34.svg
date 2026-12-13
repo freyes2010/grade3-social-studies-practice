@@ -1,17 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Ilustración escolar en perspectiva de accidentes geográficos con trece indicadores numerados">
-<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#91d5ef"/><stop offset="1" stop-color="#e1f3f9"/></linearGradient><linearGradient id="o" x2="0" y2="1"><stop stop-color="#57c3df"/><stop offset="1" stop-color="#167da9"/></linearGradient></defs>
-<rect width="1000" height="560" fill="url(#s)"/><path d="M0 370L100 330 220 350 330 300 450 350 580 300 700 345 820 300 1000 340V560H0Z" fill="url(#o)"/>
-<path d="M0 355L110 300 220 320 340 260 470 315 590 255 720 310 850 260 1000 310V425Q870 395 760 425T520 430Q390 405 270 440T0 430Z" fill="#86b85a" stroke="#557e43" stroke-width="5"/>
-<path d="M15 330L115 125 190 255 310 85 425 275 525 165 640 310 755 120 850 270 940 170 1000 260V360L0 390Z" fill="#668e4b" stroke="#4d7342" stroke-width="6"/>
-<path d="M115 125l-45 150 55-55 65 35zM310 85l-75 185 80-70 75 85zM525 165l-60 145 75-65 65 65zM755 120l-60 160 75-70 80 65zM940 170l-60 145 65-65 55 45z" fill="#dce8d2"/>
-<path d="M590 315L665 190 745 315Z" fill="#a76d48" stroke="#704b36" stroke-width="5"/><path d="M650 220l15-30 18 30z" fill="#f4efdf"/>
-<path d="M170 370L245 305H390L455 375L390 400H245Z" fill="#a6c96b" stroke="#658b48" stroke-width="5"/>
-<path d="M420 390Q500 350 570 390T730 390L700 450Q600 420 530 455T410 445Z" fill="#a6ca70"/>
-<ellipse cx="215" cy="435" rx="95" ry="30" fill="#50badc" stroke="#e9faff" stroke-width="5"/>
-<path d="M480 350Q440 390 485 415T560 465Q610 500 680 465" fill="none" stroke="#e8faff" stroke-width="28" stroke-linecap="round"/><path d="M480 350Q440 390 485 415T560 465Q610 500 680 465" fill="none" stroke="#38b4dc" stroke-width="19" stroke-linecap="round"/>
-<path d="M0 435Q130 410 220 440Q300 470 380 440Q460 410 530 445Q620 480 700 445Q810 410 900 440T1000 430" fill="none" stroke="#f4e6b9" stroke-width="11"/>
-<path d="M770 445Q830 410 880 435Q920 455 960 430Q940 495 875 485Q815 480 770 445Z" fill="#8bb65c" stroke="#527d3c" stroke-width="4"/>
-<ellipse cx="950" cy="510" rx="28" ry="10" fill="#8bb65c" stroke="#527d3c" stroke-width="3"/>
-<g stroke="#243b35" stroke-width="3" fill="none"><path d="M70 38L115 130M215 38L310 95M360 38L310 315M505 38L665 195M650 38L535 390M795 38L670 465M940 38L215 435M70 520L35 410M215 520L15 490M360 520L950 510M505 520L870 455M650 520L890 450M795 520L940 440"/></g>
-<g fill="#fff" stroke="#234d63" stroke-width="3"><circle cx="70" cy="38" r="20"/><circle cx="215" cy="38" r="20"/><circle cx="360" cy="38" r="20"/><circle cx="505" cy="38" r="20"/><circle cx="650" cy="38" r="20"/><circle cx="795" cy="38" r="20"/><circle cx="940" cy="38" r="20"/><circle cx="70" cy="520" r="20"/><circle cx="215" cy="520" r="20"/><circle cx="360" cy="520" r="20"/><circle cx="505" cy="520" r="20"/><circle cx="650" cy="520" r="20"/><circle cx="795" cy="520" r="20"/></g>
-<g fill="#18344b" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" dominant-baseline="middle"><text x="70" y="38">1</text><text x="215" y="38">2</text><text x="360" y="38">3</text><text x="505" y="38">4</text><text x="650" y="38">5</text><text x="795" y="38">6</text><text x="940" y="38">7</text><text x="70" y="520">8</text><text x="215" y="520">9</text><text x="360" y="520">10</text><text x="505" y="520">11</text><text x="650" y="520">12</text><text x="795" y="520">13</text></g><rect x="3" y="3" width="994" height="554" rx="6" fill="none" stroke="#fff" stroke-width="6"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Paisaje tridimensional con trece señalamientos de accidentes geográficos">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#8bd5f2"/><stop offset="1" stop-color="#e8f7ff"/></linearGradient>
+ <linearGradient id="sea" x2="0" y2="1"><stop stop-color="#51c6e8"/><stop offset="1" stop-color="#0879b6"/></linearGradient>
+ <linearGradient id="land" x2="0" y2="1"><stop stop-color="#a7d66c"/><stop offset="1" stop-color="#4f9a4b"/></linearGradient>
+ <marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#d93636"/></marker>
+ <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1200" height="760" rx="24" fill="url(#sky)"/>
+<ellipse cx="600" cy="630" rx="560" ry="65" fill="#163e55" opacity=".18" filter="url(#shadow)"/>
+<!-- ocean and raised landmass -->
+<path d="M0 500Q170 455 320 490T620 475T930 490T1200 465V760H0Z" fill="url(#sea)"/>
+<path d="M65 420L165 305L325 280L450 220L620 260L770 205L980 250L1120 360L1150 505L1080 590L940 610L820 570L700 630L520 610L360 650L190 590L70 520Z" fill="#8a5b3b" stroke="#65432f" stroke-width="8"/>
+<path d="M65 400L165 285L325 260L450 200L620 240L770 185L980 230L1120 340L1150 485L1080 560L940 580L820 540L700 600L520 580L360 620L190 560L70 490Z" fill="url(#land)" stroke="#397947" stroke-width="7"/>
+<!-- coastal edge / waterline -->
+<path d="M65 400L165 285L325 260L450 200L620 240L770 185L980 230L1120 340L1150 485L1080 560L940 580L820 540L700 600L520 580L360 620L190 560L70 490" fill="none" stroke="#d8e8a3" stroke-width="13"/>
+<!-- mountain and sierra -->
+<path d="M125 300L235 92L345 290Z" fill="#648e4b" stroke="#436b3d" stroke-width="7"/>
+<path d="M190 178L235 92L278 180L245 160Z" fill="#f1f3e8"/>
+<path d="M275 290L390 130L505 260L600 135L720 285" fill="#719d4c" stroke="#466f3d" stroke-width="7"/>
+<path d="M360 172L390 130L423 175L395 164Z" fill="#e9efe0"/>
+<path d="M505 260L600 135L720 285" fill="none" stroke="#4c783f" stroke-width="8"/>
+<!-- plateau -->
+<path d="M700 315L760 255L980 255L1040 315L1010 405L720 405Z" fill="#a96d45" stroke="#765039" stroke-width="6"/>
+<path d="M760 255L810 220L950 220L980 255Z" fill="#b6d875"/>
+<path d="M760 255L980 255L1040 315L1010 330L735 330Z" fill="#7ebd55"/>
+<!-- volcano -->
+<path d="M875 250L970 70L1065 250Z" fill="#87604b" stroke="#644733" stroke-width="7"/>
+<path d="M946 115L970 70L995 116L980 109Z" fill="#f0e7d4"/>
+<path d="M957 94Q930 65 952 45Q976 23 966 5Q1015 23 1000 55Q1032 72 1010 95" fill="#f4f4f1" opacity=".92"/>
+<!-- valley -->
+<path d="M300 350Q440 285 560 340Q650 390 760 350L820 480Q680 520 550 455Q420 410 300 450Z" fill="#b6d97a"/>
+<!-- lake -->
+<ellipse cx="250" cy="450" rx="110" ry="48" fill="#43b8de" stroke="#e4f7ff" stroke-width="8"/>
+<!-- river -->
+<path d="M460 290Q410 340 480 375T560 445Q620 500 690 475T800 500" fill="none" stroke="#e4f8ff" stroke-width="34" stroke-linecap="round"/>
+<path d="M460 290Q410 340 480 375T560 445Q620 500 690 475T800 500" fill="none" stroke="#35b8e2" stroke-width="23" stroke-linecap="round"/>
+<!-- bay indentation and peninsula -->
+<path d="M680 500Q750 455 830 490Q900 525 980 480Q1040 450 1110 485L1080 555Q1000 580 930 550Q850 520 780 570Z" fill="#49bce1" stroke="#d9f4ff" stroke-width="8"/>
+<path d="M910 480Q960 420 1035 430Q1090 440 1145 395L1150 485Q1080 555 1020 540Q960 520 910 480Z" fill="#82bd57" stroke="#477d3e" stroke-width="6"/>
+<!-- island -->
+<path d="M430 650Q475 585 545 590Q620 585 665 650Q620 700 540 700Q465 700 430 650Z" fill="#85bd55" stroke="#4c843e" stroke-width="7"/>
+<!-- trees -->
+<g fill="#397c43"><circle cx="150" cy="350" r="18"/><circle cx="185" cy="370" r="15"/><circle cx="350" cy="330" r="20"/><circle cx="400" cy="365" r="17"/><circle cx="570" cy="305" r="18"/><circle cx="650" cy="340" r="16"/><circle cx="800" cy="430" r="18"/><circle cx="875" cy="300" r="16"/><circle cx="1080" cy="360" r="18"/></g>
+<!-- numbered arrows: 1 mountain, 2 sierra, 3 mesa, 4 volcano, 5 valley, 6 river, 7 lake, 8 continent, 9 ocean, 10 island, 11 peninsula, 12 bay, 13 coast -->
+<g fill="none" stroke="#d93636" stroke-width="7" marker-end="url(#arr)">
+ <path d="M110 65L220 145"/><path d="M330 55L480 190"/><path d="M670 65L850 265"/><path d="M1080 55L990 135"/>
+ <path d="M160 620L400 420"/><path d="M575 585L620 470"/><path d="M110 485L220 455"/>
+ <path d="M280 690L350 540"/><path d="M1030 690L1120 660"/><path d="M650 700L560 650"/>
+ <path d="M1150 300L1070 455"/><path d="M850 690L850 520"/><path d="M35 550L90 490"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="32" font-weight="800" text-anchor="middle" dominant-baseline="middle">
+ <g fill="#fff" stroke="#d93636" stroke-width="6">
+ <circle cx="95" cy="45" r="28"/><circle cx="315" cy="35" r="28"/><circle cx="650" cy="40" r="28"/><circle cx="1100" cy="35" r="28"/>
+ <circle cx="140" cy="645" r="28"/><circle cx="570" cy="610" r="28"/><circle cx="90" cy="470" r="28"/><circle cx="260" cy="710" r="28"/>
+ <circle cx="1050" cy="710" r="28"/><circle cx="670" cy="720" r="28"/><circle cx="1160" cy="275" r="28"/><circle cx="850" cy="720" r="28"/><circle cx="30" cy="535" r="28"/>
+ </g>
+ <g fill="#18344b"><text x="95" y="45">1</text><text x="315" y="35">2</text><text x="650" y="40">3</text><text x="1100" y="35">4</text><text x="140" y="645">5</text><text x="570" y="610">6</text><text x="90" y="470">7</text><text x="260" y="710">8</text><text x="1050" y="710">9</text><text x="670" y="720">10</text><text x="1160" y="275">11</text><text x="850" y="720">12</text><text x="30" y="535">13</text></g>
+</g>
+<rect x="4" y="4" width="1192" height="752" rx="20" fill="none" stroke="#fff" stroke-width="8"/>
+</svg>
