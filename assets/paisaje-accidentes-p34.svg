@@ -42,15 +42,33 @@
 <path d="M430 650Q475 585 545 590Q620 585 665 650Q620 700 540 700Q465 700 430 650Z" fill="#85bd55" stroke="#4c843e" stroke-width="7"/>
 <!-- trees -->
 <g fill="#397c43"><circle cx="150" cy="350" r="18"/><circle cx="185" cy="370" r="15"/><circle cx="350" cy="330" r="20"/><circle cx="400" cy="365" r="17"/><circle cx="570" cy="305" r="18"/><circle cx="650" cy="340" r="16"/><circle cx="800" cy="430" r="18"/><circle cx="875" cy="300" r="16"/><circle cx="1080" cy="360" r="18"/></g>
-<!-- numbered arrows: 1 mountain, 2 sierra, 3 mesa, 4 volcano, 5 valley, 6 river, 7 lake, 8 continent, 9 ocean, 10 island, 11 peninsula, 12 bay, 13 coast -->
-<g fill="none" stroke="#d93636" stroke-width="7" marker-end="url(#arr)">
- <path d="M110 65L220 145"/><path d="M330 55L480 190"/><path d="M670 65L850 265"/><path d="M1080 55L990 135"/>
- <path d="M160 620L400 420"/><path d="M575 585L620 470"/><path d="M110 485L220 455"/>
- <path d="M280 690L350 540"/><path d="M1030 690L1120 660"/><path d="M650 700L560 650"/>
- <path d="M1150 300L1070 455"/><path d="M850 690L850 520"/><path d="M35 550L90 490"/>
+<!-- Indicadores claros: cada línea termina exactamente sobre el accidente correspondiente. -->
+<g fill="none" stroke="#17365d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M95 45L235 92"/>
+ <path d="M315 35L505 205"/>
+ <path d="M650 40L850 225"/>
+ <path d="M1100 35L970 70"/>
+ <path d="M140 645L420 410"/>
+ <path d="M570 610L620 470"/>
+ <path d="M90 470L250 450"/>
+ <path d="M260 710L350 555"/>
+ <path d="M1050 710L1120 660"/>
+ <path d="M670 720L560 650"/>
+ <path d="M1160 275L1040 455"/>
+ <path d="M850 720L850 520"/>
+ <path d="M30 535L90 490"/>
+</g>
+<g fill="#d93636" stroke="#fff" stroke-width="4">
+ <circle cx="235" cy="92" r="9"/><circle cx="505" cy="205" r="9"/>
+ <circle cx="850" cy="225" r="9"/><circle cx="970" cy="70" r="9"/>
+ <circle cx="420" cy="410" r="9"/><circle cx="620" cy="470" r="9"/>
+ <circle cx="250" cy="450" r="9"/><circle cx="350" cy="555" r="9"/>
+ <circle cx="1120" cy="660" r="9"/><circle cx="560" cy="650" r="9"/>
+ <circle cx="1040" cy="455" r="9"/><circle cx="850" cy="520" r="9"/>
+ <circle cx="90" cy="490" r="9"/>
 </g>
 <g font-family="Arial,sans-serif" font-size="32" font-weight="800" text-anchor="middle" dominant-baseline="middle">
- <g fill="#fff" stroke="#d93636" stroke-width="6">
+ <g fill="#fff" stroke="#17365d" stroke-width="6">
  <circle cx="95" cy="45" r="28"/><circle cx="315" cy="35" r="28"/><circle cx="650" cy="40" r="28"/><circle cx="1100" cy="35" r="28"/>
  <circle cx="140" cy="645" r="28"/><circle cx="570" cy="610" r="28"/><circle cx="90" cy="470" r="28"/><circle cx="260" cy="710" r="28"/>
  <circle cx="1050" cy="710" r="28"/><circle cx="670" cy="720" r="28"/><circle cx="1160" cy="275" r="28"/><circle cx="850" cy="720" r="28"/><circle cx="30" cy="535" r="28"/>
