@@ -1,37 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" role="img" aria-labelledby="title desc">
-<title id="title">Paisaje para identificar montaña, valle y río</title>
-<desc id="desc">Paisaje panorámico escolar parecido a la actividad de la página 35: una montaña al fondo, un valle amplio entre elevaciones y un río que atraviesa el paisaje. Tres recuadros vacíos permiten escribir los nombres.</desc>
-<defs>
- <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a9dcf3"/><stop offset="1" stop-color="#e7f4fa"/></linearGradient>
- <linearGradient id="grass" x2="0" y2="1"><stop stop-color="#a8c96a"/><stop offset="1" stop-color="#5d963e"/></linearGradient>
- <linearGradient id="river" x2="0" y2="1"><stop stop-color="#72d0eb"/><stop offset="1" stop-color="#2698c8"/></linearGradient>
-</defs>
-<rect width="1000" height="470" fill="url(#sky)"/>
-<g fill="#fff" opacity=".75"><path d="M90 75q30-40 70-5 38-32 70 8 35 2 26 25H80q-10-18 10-28z"/><path d="M710 70q28-36 65-4 32-28 62 8 30 0 24 22H700q-8-15 10-26z"/></g>
-<!-- Mountain range, matching the textbook's left-to-right ridge -->
-<path d="M0 285L105 115 185 205 285 95 390 220 495 145 610 260 730 165 845 260 930 190 1000 245V360H0Z" fill="#597b4a" stroke="#496b40" stroke-width="5"/>
-<path d="M35 270L105 115 155 180 105 158 78 225Z M225 165L285 95 340 165 285 137 260 188Z M445 205L495 145 545 205 495 180Z M680 225L730 165 785 225 730 195Z" fill="#d9e2d2"/>
-<!-- green valley floor -->
-<path d="M0 285Q150 250 285 290T560 295Q720 265 850 290T1000 285V470H0Z" fill="url(#grass)"/>
-<path d="M0 350Q170 315 330 350T640 345Q810 315 1000 350" fill="none" stroke="#83b956" stroke-width="28" opacity=".75"/>
-<!-- river winding through valley -->
-<path d="M240 280Q300 300 345 325T465 350Q540 365 585 405T760 440" fill="none" stroke="#e5f8ff" stroke-width="38" stroke-linecap="round"/>
-<path d="M240 280Q300 300 345 325T465 350Q540 365 585 405T760 440" fill="none" stroke="url(#river)" stroke-width="27" stroke-linecap="round"/>
-<path d="M250 278Q310 300 350 322T465 347Q540 362 585 402T760 437" fill="none" stroke="#b8edfa" stroke-width="3" stroke-linecap="round"/>
-<!-- distant trees and foreground vegetation -->
-<g fill="#397b42"><path d="M45 330l18-50 18 50zM80 345l16-43 17 43zM865 335l19-52 19 52zM910 348l16-45 17 45zM950 340l16-48 17 48z"/></g>
-<g fill="#6caa4e"><path d="M35 342h58v10H35zM70 356h54v9H70zM850 348h60v10h-60zM900 360h70v9h-70z"/></g>
-<!-- three empty label boxes and leader lines, corresponding to the worksheet's three identifications -->
-<g fill="white" fill-opacity=".94" stroke="#547a4b" stroke-width="3">
-<rect x="35" y="20" width="230" height="58" rx="9"/>
-<rect x="380" y="20" width="230" height="58" rx="9"/>
-<rect x="735" y="20" width="230" height="58" rx="9"/>
-</g>
-<g stroke="#334b35" stroke-width="4" fill="none" stroke-linecap="round">
-<path d="M150 78L125 130"/>
-<path d="M495 78L520 285"/>
-<path d="M850 78L650 390"/>
-</g>
-<g fill="#334b35"><circle cx="125" cy="130" r="6"/><circle cx="520" cy="285" r="6"/><circle cx="650" cy="390" r="6"/></g>
-<rect x="4" y="4" width="992" height="462" rx="5" fill="none" stroke="#fff" stroke-width="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" role="img" aria-labelledby="t d">
+<title id="t">Paisaje de montaña, valle y río</title><desc id="d">Ilustración panorámica escolar con montañas al fondo, un valle verde en el centro y un río que cruza la parte inferior. Tres indicadores señalan montaña, valle y río.</desc>
+<defs><linearGradient id="cielo" x2="0" y2="1"><stop stop-color="#a9def4"/><stop offset="1" stop-color="#e4f4fb"/></linearGradient><linearGradient id="agua" x2="0" y2="1"><stop stop-color="#70cce7"/><stop offset="1" stop-color="#248dbd"/></linearGradient></defs>
+<rect width="1000" height="410" fill="url(#cielo)"/>
+<g fill="#fff" opacity=".8"><path d="M80 75q30-35 65-4 35-25 65 8 30 3 24 20H70q-10-13 10-24z"/><path d="M720 60q30-34 65-5 35-26 66 8 28 4 20 20H710q-8-14 10-23z"/></g>
+<!-- cordillera del fondo -->
+<path d="M0 255L90 125 150 185 250 95 335 200 425 130 515 218 610 105 700 205 805 130 900 220 1000 160V330H0Z" fill="#597b4a"/>
+<path d="M0 255L90 125 150 185 250 95 335 200 425 130 515 218 610 105 700 205 805 130 900 220 1000 160" fill="none" stroke="#426b43" stroke-width="7" stroke-linejoin="round"/>
+<path d="M90 125l-28 95 60-55 28 20zM250 95l-48 100 56-43 57 48zM425 130l-45 90 63-42 43 40zM610 105l-48 110 66-49 56 39zM805 130l-45 94 61-46 57 42z" fill="#8dbb67"/>
+<!-- laderas y valle -->
+<path d="M0 255Q170 230 300 270T570 270Q760 225 1000 255V410H0Z" fill="#7eae4e"/>
+<path d="M0 300Q180 265 350 300T700 292Q850 270 1000 295V410H0Z" fill="#a5c96c"/>
+<path d="M0 330Q180 300 350 330T700 318Q850 300 1000 325" fill="none" stroke="#6e9d47" stroke-width="18"/>
+<!-- río serpenteante -->
+<path d="M590 255Q530 275 570 305T640 350Q690 382 760 350T900 355Q950 365 1000 350" fill="none" stroke="#e6f8ff" stroke-width="42" stroke-linecap="round"/>
+<path d="M590 255Q530 275 570 305T640 350Q690 382 760 350T900 355Q950 365 1000 350" fill="none" stroke="url(#agua)" stroke-width="32" stroke-linecap="round"/>
+<path d="M590 255Q530 275 570 305T640 350Q690 382 760 350T900 355Q950 365 1000 350" fill="none" stroke="#bcecf8" stroke-width="3" stroke-linecap="round"/>
+<!-- vegetación y árboles -->
+<g fill="#347a42"><path d="M38 315l20-60 20 60zM80 328l18-52 18 52zM155 320l20-60 20 60zM880 300l20-62 20 62zM925 315l18-53 18 53z"/></g><g fill="#5b9b45"><circle cx="58" cy="253" r="14"/><circle cx="98" cy="276" r="13"/><circle cx="176" cy="258" r="15"/><circle cx="900" cy="238" r="16"/><circle cx="944" cy="262" r="14"/></g>
+<!-- tres marcadores visuales -->
+<g fill="#fff" stroke="#385b3b" stroke-width="3"><rect x="28" y="18" width="230" height="52" rx="8"/><rect x="385" y="18" width="230" height="52" rx="8"/><rect x="742" y="18" width="230" height="52" rx="8"/></g>
+<g fill="#20354a" font-family="Arial,sans-serif" font-size="26" font-weight="bold" text-anchor="middle"><text x="143" y="53">1</text><text x="500" y="53">2</text><text x="857" y="53">3</text></g>
+<g stroke="#243f32" stroke-width="4" fill="none" stroke-linecap="round"><path d="M143 70L250 98"/><path d="M500 70L480 285"/><path d="M857 70L835 355"/></g>
+<g fill="#243f32"><circle cx="250" cy="98" r="6"/><circle cx="480" cy="285" r="6"/><circle cx="835" cy="355" r="6"/></g>
+<rect x="4" y="4" width="992" height="402" rx="6" fill="none" stroke="#fff" stroke-width="8"/>
 </svg>
