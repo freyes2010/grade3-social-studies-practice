@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-label="Ilustración escolar en perspectiva de accidentes geográficos con trece indicadores numerados">
+<defs><linearGradient id="s" x2="0" y2="1"><stop stop-color="#91d5ef"/><stop offset="1" stop-color="#e1f3f9"/></linearGradient><linearGradient id="o" x2="0" y2="1"><stop stop-color="#57c3df"/><stop offset="1" stop-color="#167da9"/></linearGradient></defs>
+<rect width="1000" height="560" fill="url(#s)"/><path d="M0 370L100 330 220 350 330 300 450 350 580 300 700 345 820 300 1000 340V560H0Z" fill="url(#o)"/>
+<path d="M0 355L110 300 220 320 340 260 470 315 590 255 720 310 850 260 1000 310V425Q870 395 760 425T520 430Q390 405 270 440T0 430Z" fill="#86b85a" stroke="#557e43" stroke-width="5"/>
+<path d="M15 330L115 125 190 255 310 85 425 275 525 165 640 310 755 120 850 270 940 170 1000 260V360L0 390Z" fill="#668e4b" stroke="#4d7342" stroke-width="6"/>
+<path d="M115 125l-45 150 55-55 65 35zM310 85l-75 185 80-70 75 85zM525 165l-60 145 75-65 65 65zM755 120l-60 160 75-70 80 65zM940 170l-60 145 65-65 55 45z" fill="#dce8d2"/>
+<path d="M590 315L665 190 745 315Z" fill="#a76d48" stroke="#704b36" stroke-width="5"/><path d="M650 220l15-30 18 30z" fill="#f4efdf"/>
+<path d="M170 370L245 305H390L455 375L390 400H245Z" fill="#a6c96b" stroke="#658b48" stroke-width="5"/>
+<path d="M420 390Q500 350 570 390T730 390L700 450Q600 420 530 455T410 445Z" fill="#a6ca70"/>
+<ellipse cx="215" cy="435" rx="95" ry="30" fill="#50badc" stroke="#e9faff" stroke-width="5"/>
+<path d="M480 350Q440 390 485 415T560 465Q610 500 680 465" fill="none" stroke="#e8faff" stroke-width="28" stroke-linecap="round"/><path d="M480 350Q440 390 485 415T560 465Q610 500 680 465" fill="none" stroke="#38b4dc" stroke-width="19" stroke-linecap="round"/>
+<path d="M0 435Q130 410 220 440Q300 470 380 440Q460 410 530 445Q620 480 700 445Q810 410 900 440T1000 430" fill="none" stroke="#f4e6b9" stroke-width="11"/>
+<path d="M770 445Q830 410 880 435Q920 455 960 430Q940 495 875 485Q815 480 770 445Z" fill="#8bb65c" stroke="#527d3c" stroke-width="4"/>
+<ellipse cx="950" cy="510" rx="28" ry="10" fill="#8bb65c" stroke="#527d3c" stroke-width="3"/>
+<g stroke="#243b35" stroke-width="3" fill="none"><path d="M70 38L115 130M215 38L310 95M360 38L310 315M505 38L665 195M650 38L535 390M795 38L670 465M940 38L215 435M70 520L35 410M215 520L15 490M360 520L950 510M505 520L870 455M650 520L890 450M795 520L940 440"/></g>
+<g fill="#fff" stroke="#234d63" stroke-width="3"><circle cx="70" cy="38" r="20"/><circle cx="215" cy="38" r="20"/><circle cx="360" cy="38" r="20"/><circle cx="505" cy="38" r="20"/><circle cx="650" cy="38" r="20"/><circle cx="795" cy="38" r="20"/><circle cx="940" cy="38" r="20"/><circle cx="70" cy="520" r="20"/><circle cx="215" cy="520" r="20"/><circle cx="360" cy="520" r="20"/><circle cx="505" cy="520" r="20"/><circle cx="650" cy="520" r="20"/><circle cx="795" cy="520" r="20"/></g>
+<g fill="#18344b" font-family="Arial" font-size="24" font-weight="bold" text-anchor="middle" dominant-baseline="middle"><text x="70" y="38">1</text><text x="215" y="38">2</text><text x="360" y="38">3</text><text x="505" y="38">4</text><text x="650" y="38">5</text><text x="795" y="38">6</text><text x="940" y="38">7</text><text x="70" y="520">8</text><text x="215" y="520">9</text><text x="360" y="520">10</text><text x="505" y="520">11</text><text x="650" y="520">12</text><text x="795" y="520">13</text></g><rect x="3" y="3" width="994" height="554" rx="6" fill="none" stroke="#fff" stroke-width="6"/></svg>
